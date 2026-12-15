@@ -1,7 +1,7 @@
 {
   "name": "simonlaustsen-skills",
-  "version": "0.1.0",
-  "description": "Simon Laustsen's agent skills. Starts with a three-axis pull request review.",
+  "version": "0.2.0",
+  "description": "Simon Laustsen's agent skills. Starts with a three-axis pull request review that posts inline comments.",
   "author": {
     "name": "Simon Laustsen"
   },

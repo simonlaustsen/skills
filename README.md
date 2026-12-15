@@ -23,7 +23,7 @@ npx skills@latest add simonlaustsen/skills
 
 ### Engineering
 
-- **[review-pr](./skills/engineering/review-pr/SKILL.md)**: Review a pull request, yours or someone else's, on three separate axes (Spec, Correctness, Standards) run as parallel sub-agents, plus a merge-danger call. For your own PR it is a pre-review to-do list; for someone else's it drafts comments you can send. Never posts, approves or requests changes without an explicit yes.
+- **[review-pr](./skills/engineering/review-pr/SKILL.md)**: Review a pull request, yours or someone else's, on three separate axes (Spec, Correctness, Standards) run as parallel sub-agents. Posts one inline comment per finding on the line it concerns, each marked Blocking, Should fix or Optional, with one-click `suggestion` blocks for small fixes, in a polite, plain-English tone. Shows the comments first and posts only on your yes. Never approves or requests changes.
 
 ## Adding a skill
 
