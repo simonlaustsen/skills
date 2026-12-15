@@ -1,0 +1,17 @@
+{
+  "name": "simonlaustsen",
+  "owner": {
+    "name": "Simon Laustsen"
+  },
+  "description": "Simon Laustsen's skills, as an installable Claude Code plugin.",
+  "plugins": [
+    {
+      "name": "simonlaustsen-skills",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Simon Laustsen's agent skills. Starts with a three-axis pull request review.",
+      "category": "engineering",
+      "keywords": ["engineering", "skills", "code-review"]
+    }
+  ]
+}
