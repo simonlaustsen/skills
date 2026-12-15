@@ -8,10 +8,10 @@
     {
       "name": "simonlaustsen-skills",
       "source": "./",
-      "version": "0.3.0",
-      "description": "Simon Laustsen's agent skills. Starts with a three-axis pull request review that posts inline comments.",
+      "version": "0.4.0",
+      "description": "Simon Laustsen's agent skills. Starts with a pull request review (spec, correctness, clean code, accessibility) that posts inline comments.",
       "category": "engineering",
-      "keywords": ["engineering", "skills", "code-review"]
+      "keywords": ["engineering", "skills", "code-review", "accessibility", "clean-code"]
     }
   ]
 }

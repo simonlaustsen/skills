@@ -23,7 +23,7 @@ npx skills@latest add simonlaustsen/skills
 
 ### Engineering
 
-- **[review-pr](./skills/engineering/review-pr/SKILL.md)**: Review a pull request, yours or someone else's, on three separate axes (Spec, Correctness, Standards) run as parallel sub-agents. Posts one inline comment per finding on the line it concerns, each marked Blocking, Should fix or Optional, with one-click `suggestion` blocks for small fixes, in a polite, plain-English tone. Posts straight away, and never approves or requests changes.
+- **[review-pr](./skills/engineering/review-pr/SKILL.md)**: Review a pull request, yours or someone else's, on separate axes run as parallel sub-agents: Spec, Correctness, Standards (the repo's own rules plus a [clean-code baseline](./skills/engineering/review-pr/references/clean-code.md) from labs42io/clean-code-typescript) and Accessibility (UI changes, [WCAG 2.2 AA checklist](./skills/engineering/review-pr/references/accessibility.md)). Posts one inline comment per finding, marked Blocking, Should fix or Optional, with one-click `suggestion` blocks for small fixes, in a polite, plain-English tone. Posts straight away, and never approves or requests changes.
 
 ## Adding a skill
 
@@ -33,4 +33,4 @@ npx skills@latest add simonlaustsen/skills
 
 ## Credits
 
-Inspired by [Matt Pocock's skills](https://github.com/mattpocock/skills) (MIT).
+Inspired by [Matt Pocock's skills](https://github.com/mattpocock/skills) (MIT). The clean-code baseline in `review-pr` is distilled from [labs42io/clean-code-typescript](https://github.com/labs42io/clean-code-typescript) (MIT).
