@@ -24,6 +24,7 @@ npx skills@latest add simonlaustsen/skills
 ### Engineering
 
 - **[review-pr](./skills/engineering/review-pr/SKILL.md)**: Review a pull request, yours or someone else's, on separate axes run as parallel sub-agents: Spec, Correctness, Standards (the repo's own rules plus a [clean-code baseline](./skills/engineering/review-pr/references/clean-code.md) from labs42io/clean-code-typescript) and Accessibility (UI changes, [WCAG 2.2 AA checklist](./skills/engineering/review-pr/references/accessibility.md)). Posts one inline comment per finding, marked Blocking, Should fix or Optional, with one-click `suggestion` blocks for small fixes, in a polite, plain-English tone. Posts straight away, and never approves or requests changes.
+- **[rename-chat](./skills/engineering/rename-chat/SKILL.md)**: Rename the current chat to `<id> - <topic> - <activity>`, such as `#1234 - Asset filters - review`, so it is easy to find in the sidebar. Uses the harness's own rename tool, re-renames when a better ID appears, and keeps a `(waiting: ...)` suffix while blocked.
 
 ## Adding a skill
 
