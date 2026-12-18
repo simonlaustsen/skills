@@ -39,8 +39,6 @@ gh pr diff <pr>
 gh api user --jq .login
 ```
 
-`gh` may have several accounts. If a read fails on access, say which account is active and stop rather than guessing. Decide the mode by comparing the PR author with the authenticated login. If the PR is merged or closed, say so and ask whether to continue.
-
 A diff too large to review honestly (hundreds of files, generated code) is worth saying out loud: review by area, name what you skipped, and do not pretend to full coverage.
 
 ### 2. Read what is already said
